@@ -1,0 +1,344 @@
+#mynav {
+  overflow: hidden;
+ 
+  padding: 50px 10px;
+  transition: 0.4s;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 99;
+}
+.navbar-dark .navbar-nav .nav-link{
+	color:black;
+}
+#mynav a {
+  float: left;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 18px; 
+  line-height: 25px;
+  border-radius: 4px;
+}
+
+#mynav #logo {
+  font-size: 35px;
+  font-weight: bold;
+  transition: 0.4s;
+}
+
+
+.justify-content-md-center {
+  
+    justify-content: right !important;
+}	
+.bg-1{
+	background-image: url("bg1.jpg");
+z-index: 9;
+transform: translate3d(0px, -100%, 0px);
+display: flex;
+flex-flow: column wrap;
+
+transition: all ease 1s;
+background-size: cover;
+background-position: 50% 50%;
+background-repeat: no-repeat;
+transform: translateY(0) scale(1);
+transition: all .9s;
+transition-delay: .3s;
+width:100%;
+height:100vh;
+}
+.bg-2{
+	background-color:#141315;
+z-index: 9;
+transform: translate3d(0px, -100%, 0px);
+display: flex;
+flex-flow: column wrap;
+
+transition: all ease 1s;
+padding:80px 0px;
+transform: translateY(0) scale(1);
+transition: all .9s;
+transition-delay: .3s;
+width:100%;
+
+}
+.heder-bg{
+	background: url(headingbg.png)  top center;
+width: 100%;
+height:100vh;
+margin: 0 auto;
+text-align: center;
+}
+.h2-bg{
+	background: url(headingbg.png) no-repeat  top center;
+width: 300px;
+height:250px;
+margin: 0 auto;
+text-align: center;
+padding-top:50px;
+}
+p{
+	color:grey;
+	font-size:17px;
+}
+.heading{
+	max-width:700px;
+	margin: 0 auto;
+	margin-top:200px;
+}
+h5{
+	color:#fff;
+	text-transform: uppercase;
+font-size: 19px;
+font-weight: 500;
+letter-spacing: 1.5px;
+margin-bottom: 10px;
+text-align:center;
+font-family: 'Dosis', sans-serif;
+text-rendering: optimizeLegibility;
+}
+.tab {
+    overflow: hidden;
+    
+}
+
+/* Style the buttons inside the tab */
+.tab button {
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px 10px;
+    transition: 0.3s;
+    font-size: 16px;
+	font-weight: 600;
+	color: #fff;
+text-transform: uppercase;
+	
+   
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+   background-color: #b0ca1e;
+	color:#fff;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+  background-color: #b0ca1e;
+}
+
+/* Style the tab content */
+.tabcontent {
+    display: none;
+	width:100%;
+    border-top: none;
+	margin-top:20px;
+	
+}
+.header {
+    text-align: center;
+    padding: 32px;
+}
+
+.row {
+    display: -ms-flexbox; /* IE10 */
+    display: flex;
+    -ms-flex-wrap: wrap; /* IE10 */
+    flex-wrap: wrap;
+    padding: 0 4px;
+}
+
+/* Create four equal columns that sits next to each other */
+.column {
+    -ms-flex: 25%; /* IE10 */
+    flex: 25%;
+    max-width: 25%;
+    padding: 0 4px;
+}
+
+.column img {
+    margin-top: 8px;
+    vertical-align: middle;
+}
+
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media screen and (max-width: 800px) {
+    .column {
+        -ms-flex: 50%;
+        flex: 50%;
+        max-width: 50%;
+    }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+    .column {
+        -ms-flex: 100%;
+        flex: 100%;
+        max-width: 100%;
+    }
+}
+</style>
+h1{
+	line-height: 90px;
+	color:#fff;
+	font-weight: 600;
+letter-spacing: 3px;
+margin-bottom: 0;
+text-align:center;
+font-size: 66px;
+font-family: 'Dosis', sans-serif;
+text-rendering: optimizeLegibility;
+}
+.heading h1{
+	line-height: 90px;
+	color:#fff;
+	font-weight: 600;
+letter-spacing: 3px;
+margin-bottom: 0;
+text-align:center;
+font-size: 66px;
+font-family: 'Dosis', sans-serif;
+text-rendering: optimizeLegibility;
+}
+h2{
+	line-height: 90px;
+	color:#fff;
+	font-weight: 600;
+letter-spacing: 3px;
+margin-bottom: 0;
+font-size: 50px;
+text-align:center;
+font-family: 'Dosis', sans-serif;
+text-rendering: optimizeLegibility;
+}
+h3{
+	line-height: 90px;
+	color:#fff;
+	font-weight: 600;
+letter-spacing: 3px;
+margin-bottom: 0;
+font-size: 40px;
+text-align:left;
+font-family: 'Dosis', sans-serif;
+text-rendering: optimizeLegibility;
+}
+button{
+	margin-top:40px;
+	margin-right: 40px;
+	position: relative;
+color: #fff;
+-webkit-border-radius: 0;
+border-radius: 0;
+font-size: 14px;
+background-color: #b0ca1e;
+text-transform: uppercase;
+font-weight: 600;
+-webkit-border-radius: 30px;
+border-radius: 30px;
+border: none;
+outline: 0 !important;
+font-family: Poppins,sans-serif;
+padding: 11px 30px 11px 30px;
+display: inline-block;
+letter-spacing: 1px;
+cursor: pointer;
+width: auto;
+-webkit-transition: all .4s !important;
+-o-transition: all .4s !important;
+transition: all .4s !important;
+}
+button:hover{
+	background:#fff;
+	color:#666;
+}
+.person-img{
+	background-image: url("about.png");
+	background-position:center;
+	
+	padding:5px;
+	transition: all ease 1s;
+}
+
+.person-text{
+	padding:20px;
+}
+.social-link{
+	margin-top:-40px;
+	position:relative;
+	
+}
+
+.services{
+	padding:20px;
+	background:#fff;
+	margin-bottom:30px;
+	border-radius:10px;
+}
+.services h5{
+	color:inherit;
+	font-weight:600;
+	border-bottom:2px solid #b0ca1e;
+	transition: all ease 1s;
+}
+.services:hover{
+	margin-top:-5px;
+	transition: all ease 0.5s;
+}
+.contact input{
+	width:100%;
+	padding:15px 10px;
+	background:#ddd;
+	border:none;
+	Border-radius:5px;
+	margin-bottom:20px;
+}
+.contact{
+	color:#fff;
+	text-align:left;
+	font-weight:600;
+}
+.contact textarea{
+	width:100%;
+	padding:15px 10px;
+	background:#ddd;
+	border:none;
+	Border-radius:5px;
+	margin-bottom:20px;
+}
+.contact iframe{
+	width:100%;
+	max-height:300px;
+	border:10px solid #fff;
+}
+.contact h4{
+	font-size:20px;
+	color:#ddd;
+}
+.footer{
+	width:100%;
+	float:left;
+	background-color:#333;
+	border-top:2px solid #363636;
+	border-bottom:1px solid #363636;
+	padding:20px 0px;
+}
+#loading {
+		-webkit-animation: rotation 2s infinite linear;
+		
+}
+
+@-webkit-keyframes rotation {
+		from {
+				-webkit-transform: rotate(0deg);
+		}
+		to {
+				-webkit-transform: rotate(359deg);
+		}
+}
